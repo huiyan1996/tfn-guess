@@ -1,0 +1,16 @@
+{
+  "name": "photo-guess-quiz-local-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local photo quiz admin with safe Git CLI publishing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "github:create": "node scripts/create-github-repo.js",
+    "build:pages": "node scripts/publish-static-data.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
