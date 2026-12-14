@@ -1695,6 +1695,22 @@
       "hint": "",
       "image": "./images/ead0f1e0a1f6e8b31807faafbf0da877-1797246950817-nuvhu.jpg",
       "points": 10
+    },
+    {
+      "id": "mxn77hrx-7eo4yx",
+      "name": "Folk",
+      "aliases": "Lafolk, Folk Ratchanon",
+      "hint": "",
+      "image": "./images/circular-th-46795461-1-20261019-034604-1797248256182-r3w62.jpg",
+      "points": 10
+    },
+    {
+      "id": "mxn77hrx-6qpd7k",
+      "name": "Dome",
+      "aliases": "Dome Phemadech",
+      "hint": "",
+      "image": "./images/domephm-4251942180-3-20260201-130534-1797248256188-6ky9f.jpg",
+      "points": 10
     }
   ]
 }
