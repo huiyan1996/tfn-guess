@@ -75,7 +75,7 @@
     {
       "id": "mxn1co6o-l7din4",
       "name": "Gulf",
-      "aliases": "",
+      "aliases": "糕糕",
       "hint": "",
       "image": "./images/img-2891-11-1797238420068-d3qun.jpg",
       "points": 10
@@ -101,7 +101,7 @@
       "name": "Mean",
       "aliases": "34",
       "hint": "",
-      "image": "./images/img-2891-21-1797238420069-iroki.jpg",
+      "image": "./images/7cb7462a35e1c02ca3a004b8a2cff962-1797302887460-mad1k.jpg",
       "points": 10
     },
     {
@@ -125,7 +125,7 @@
       "name": "Maxky",
       "aliases": "",
       "hint": "",
-      "image": "./images/img-2891-31-1797238420069-zofla.jpg",
+      "image": "./images/tispky-pp-25790989-3-20260321-210146-1797302789728-91f0v.jpg",
       "points": 10
     },
     {
@@ -163,7 +163,7 @@
     {
       "id": "mxn1co6o-1wi5ak",
       "name": "Peter",
-      "aliases": "Peterpan",
+      "aliases": "Peterpan, 汪彬",
       "hint": "",
       "image": "./images/img-2892-13-1797238420070-jddu0.jpg",
       "points": 10
@@ -211,7 +211,7 @@
     {
       "id": "mxn1co6o-heh922",
       "name": "Auau",
-      "aliases": "",
+      "aliases": "呜呜",
       "hint": "",
       "image": "./images/img-2892-33-1797238420070-myy06.jpg",
       "points": 10
@@ -1710,6 +1710,22 @@
       "aliases": "Dome Phemadech",
       "hint": "",
       "image": "./images/domephm-4251942180-3-20260201-130534-1797248256188-6ky9f.jpg",
+      "points": 10
+    },
+    {
+      "id": "mxo40ht1-7useyh",
+      "name": "First",
+      "aliases": "小红",
+      "hint": "",
+      "image": "./images/f-piyangkull-2325584452-1-20241103-01291-1797303356943-2tote.jpg",
+      "points": 10
+    },
+    {
+      "id": "mxo40ht1-ju9tcn",
+      "name": "Toru",
+      "aliases": "Torutaki, 小绿",
+      "hint": "",
+      "image": "./images/toru-taki-2656538465-20191017-132331-1797303356958-vhfdf.jpg",
       "points": 10
     }
   ]
